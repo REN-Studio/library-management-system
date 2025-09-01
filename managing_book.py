@@ -1,5 +1,5 @@
-library_books = [{"title": "Book1", "author": "Author1", "published": "2023-01-01", "isbn": "1234567890"},
-                 {"title": "Book2", "author": "Author2", "published": "2023-02-01", "isbn": "0987654321"}]
+library_books = [{"title": "Diary of A Wimpy Kid Book 1", "author": "Jeff Kiney", "published": "2007-04-01", "isbn": "9780810993136"},
+                 {"title": "Super Bus 1", "author": "Maria Jose Lobo & Pepita Subira", "published": "1999-2-1", "isbn": "9780333755440"}]
 
 def add_book():
     title = input("Enter the book title: ")
