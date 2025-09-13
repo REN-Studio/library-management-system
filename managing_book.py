@@ -45,10 +45,12 @@ def update_book():
             print("Book found!")
             new_title = input("Enter the new title: ")
             new_author = input("Enter the new author: ")
+            new_published = input("Enter the new published date: ")
+            new_isbn = input("Enter the new ISBN number: ")
             book['title'] = new_title
             book['author'] = new_author
-            book['published'] = input("Enter the new published date: ")
-            book['isbn'] = input("Enter the new ISBN number: ")
+            book['published'] = new_published
+            book['isbn'] = new_isbn
             print(f"Book updated: {book}\n")
             return
     print("No matching books found.\n")
